@@ -1,0 +1,156 @@
+/* ===== dark mode, matched to reference ===== */
+.dk .hero .glow {
+  background: radial-gradient(
+    closest-side,
+    rgba(120, 28, 52, 0.42),
+    rgba(80, 20, 40, 0.16) 55%,
+    transparent
+  );
+}
+.dk .roles a {
+  color: #6b6963;
+}
+.dk .roles a.on {
+  color: var(--ink);
+}
+.dk .roles a:hover {
+  color: var(--acc);
+}
+.dk .btn.solid {
+  background: #ece8df;
+  color: #14130f;
+  border-color: #ece8df;
+  box-shadow: none;
+}
+.dk .btn.solid:hover {
+  background: var(--acc);
+  border-color: var(--acc);
+  color: #14130f;
+  box-shadow: 0 10px 30px -6px rgba(255, 79, 15, 0.6);
+}
+.dk .btn:not(.solid) {
+  border-color: #3a3934;
+  color: var(--ink);
+}
+.dk .btn:not(.solid):hover {
+  border-color: var(--ink);
+}
+.dk .menu ol:hover a {
+  color: #5f5d58;
+}
+.dk .menu ol a:hover {
+  color: var(--acc);
+}
+.dk .pill {
+  border-color: #34332e;
+  color: var(--ink);
+}
+.dk .pill:hover {
+  border-color: var(--ink);
+}
+.dk .pill.on {
+  background: #e4e1dc;
+  color: #14130f;
+  border-color: #e4e1dc;
+}
+.dk .arw {
+  background: #ece8df;
+  color: #14130f;
+}
+.dk .arw:hover:not(:disabled) {
+  background: var(--acc);
+  color: #14130f;
+}
+.dk .arw:disabled {
+  background: #5f5e5a;
+  color: #14130f;
+}
+.dk .chip {
+  border-color: #34332e;
+  color: #d6d2c9;
+}
+.dk .card,
+.dk .tcard {
+  background: transparent;
+  border-color: #2e2d29;
+}
+.dk .card .top span:first-child {
+  color: #8a877f;
+}
+.dk .card h3,
+.dk .tcard h3 {
+  color: var(--ink);
+}
+.dk .card:hover,
+.dk .tcard:hover {
+  background: #ece8df;
+  color: #1c1b18;
+  border-color: #ece8df;
+  box-shadow: 0 30px 60px -24px rgba(0, 0, 0, 0.85);
+}
+.dk .card:hover h3,
+.dk .tcard:hover h3,
+.dk .card:hover .links a {
+  color: #1c1b18;
+}
+.dk .card:hover p,
+.dk .card:hover .top span:first-child,
+.dk .tcard:hover .org,
+.dk .tcard:hover p {
+  color: #5c5a54;
+}
+.dk .card:hover .chip,
+.dk .tcard:hover .chip {
+  border-color: #cdc8be;
+  color: #3a3935;
+}
+.dk .card:hover .links,
+.dk .tcard:hover .foot {
+  border-color: #d6d1c7;
+}
+.dk .card .links a:hover,
+.dk .card:hover .links a:hover {
+  color: var(--acc);
+}
+.dk .tile {
+  background: #1b1a17;
+  border-color: #2b2a26;
+  color: #d6d2c9;
+}
+.dk .tile:hover {
+  color: color-mix(in srgb, var(--c) 78%, #fff);
+  border-color: color-mix(in srgb, var(--c) 78%, #fff);
+  box-shadow: 0 12px 26px -14px color-mix(in srgb, var(--c) 70%, #fff);
+}
+.dk .box,
+.dk .stat {
+  background: #1b1a17;
+}
+.dk .stat:hover {
+  border-color: var(--ink);
+}
+.dk .ah a,
+.dk .hfoot,
+.dk .lvl small {
+  color: #8a877f;
+}
+.dk .social {
+  background: #1b1a17;
+  border-color: #2b2a26;
+}
+.dk .social a {
+  background: #14130f;
+  border-color: #2e2d29;
+}
+.dk .social a:hover {
+  background: #ece8df;
+  color: #14130f;
+  border-color: #ece8df;
+}
+.dk .when::after {
+  background: var(--bg);
+}
+.dk .tcol:first-child .when::after,
+.dk .tcol:hover .when::after {
+  background: var(--acc);
+}

@@ -1,0 +1,112 @@
+/* Draggable window that shows the site in dark mode */
+
+.lens {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  pointer-events: none;
+  display: none;
+}
+.lens.open {
+  display: block;
+}
+.lens-pg {
+  position: absolute;
+  inset: 0;
+  background: var(--bg);
+  color: var(--ink);
+  overflow: hidden;
+  pointer-events: auto;
+  user-select: none;
+  -webkit-user-select: none;
+}
+body.lensdrag,
+body.lensdrag * {
+  cursor: grabbing !important;
+  user-select: none;
+}
+.lens-pg .stage {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+.lens-pg header {
+  position: absolute;
+}
+.lens-pg .card {
+  animation: none !important;
+}
+.lens-pg.noanim .ghost span,
+.lens-pg.noanim .title span {
+  animation: none;
+}
+.lens-frame {
+  position: fixed;
+  z-index: 56;
+  border: 1.5px solid var(--acc);
+  border-radius: 10px;
+  pointer-events: none;
+  display: none;
+  box-shadow: 0 30px 70px -20px rgba(0, 0, 0, 0.4);
+}
+.lens-frame.open {
+  display: block;
+}
+.lens-frame .hdl {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  border: 1.5px solid var(--acc);
+  border-radius: 2px;
+  pointer-events: auto;
+}
+.lens-frame .tl {
+  left: -6px;
+  top: -6px;
+  cursor: nwse-resize;
+}
+.lens-frame .br {
+  right: -6px;
+  bottom: -6px;
+  cursor: nwse-resize;
+}
+.lens-bar {
+  position: absolute;
+  left: -1px;
+  top: calc(100% + 10px);
+  display: flex;
+  background: var(--acc);
+  color: #fff;
+  border-radius: 6px;
+  pointer-events: auto;
+  font:
+    700 11px var(--font-jetbrains),
+    monospace;
+  overflow: hidden;
+  box-shadow: 0 8px 20px -8px rgba(255, 79, 15, 0.6);
+}
+.lens-bar > * {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 9px;
+  color: #fff;
+}
+.lens-bar > * + * {
+  border-left: 1px solid rgba(255, 255, 255, 0.3);
+}
+.lens-bar .mv {
+  cursor: grab;
+}
+.lens-bar .mv:active {
+  cursor: grabbing;
+}
+.lens-bar button:hover {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.lens-pg .hs {
+  scroll-behavior: auto;
+  scroll-snap-type: none;
+}
