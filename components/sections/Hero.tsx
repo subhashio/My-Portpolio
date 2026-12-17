@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { focusAreas, site } from "@/lib/content";
+import { focusAreas, seo, site } from "@/lib/content";
 import { Panel } from "../Panel";
 import { SiteLink } from "../SiteLink";
 import { useHero, useSite } from "../site-context";
@@ -22,7 +22,7 @@ export function Hero() {
       <div className="photo">
         <Image
           src="/portrait.webp"
-          alt={site.name}
+          alt={`Portrait of ${site.name}, ${seo.jobTitle.toLowerCase()}`}
           width={1048}
           height={1100}
           sizes="(max-width: 820px) 82vw, 42vw"
@@ -31,6 +31,8 @@ export function Hero() {
       </div>
       <div className="left">
         <h1 key={`title-${personaTick}`} onClick={() => goTo("work")}>
+          {/* Read by Google and screen readers; the name is already shown in the logo. */}
+          <span className="sr-only">{site.name}, </span>
           {persona.lines.map((line, i) => (
             <span key={line} style={{ animationDelay: `${i * 80}ms` }}>
               {line}{" "}
