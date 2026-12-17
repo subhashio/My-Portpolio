@@ -1,3 +1,0 @@
-This is my portfolio website.
-It showcases my projects, skills, and experience as a backend-focused full stack engineer.
-The site includes a hero introduction, project case studies, and contact links.
