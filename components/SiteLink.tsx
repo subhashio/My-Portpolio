@@ -1,6 +1,6 @@
 import type { ComponentProps } from "react";
 
-/** External link. A "#" href means "no destination yet": it renders but goes nowhere. */
+/** External link or file. A "#" href means "no destination yet": it renders but goes nowhere. */
 export function SiteLink({ href, onClick, ...rest }: ComponentProps<"a"> & { href: string }) {
   if (href === "#") {
     return (
@@ -14,6 +14,8 @@ export function SiteLink({ href, onClick, ...rest }: ComponentProps<"a"> & { hre
       />
     );
   }
-  const newTab = href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {};
+  // Other sites and PDFs open in a new tab so the portfolio stays open.
+  const newTab =
+    href.startsWith("http") || href.endsWith(".pdf") ? { target: "_blank", rel: "noopener noreferrer" } : {};
   return <a href={href} onClick={onClick} {...newTab} {...rest} />;
 }

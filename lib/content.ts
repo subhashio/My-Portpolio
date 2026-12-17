@@ -44,7 +44,7 @@ export const site = {
   name: "Subhash Adhikari",
   tagline:
     "Backend-focused engineer building software that works, scales, and lasts.",
-  resumeUrl: "#",
+  resumeUrl: "/subhash-adhikari-cv.pdf",
 };
 
 /** What search engines and link previews show. Carried over from the old site and updated. */
