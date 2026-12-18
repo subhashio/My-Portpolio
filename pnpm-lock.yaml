@@ -11,6 +11,9 @@ importers:
       '@next/third-parties':
         specifier: 16.5.3
         version: 16.5.3(next@16.5.3(@babel/core@7.29.20)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      marked:
+        specifier: ^18.4.2
+        version: 18.4.2
       next:
         specifier: 16.5.3
         version: 16.5.3(@babel/core@7.29.20)(@types/node@20.19.43)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -20,6 +23,9 @@ importers:
       react-dom:
         specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
+      sugar-high:
+        specifier: ^2.8.0
+        version: 2.8.0
     devDependencies:
       '@tailwindcss/turbopack':
         specifier: 4.3.3
@@ -1535,6 +1541,11 @@ packages:
   magic-string@0.30.21:
     resolution: {integrity: sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxyyjNp80yg0XV4vUhnDer/lvvlqM/arB5bXQN5K2/3oinyCRyx8T2CQ==}
 
+  marked@18.4.2:
+    resolution: {integrity: sha512-EHujIgGWudiac7qfNcbxZNaxyQej0dGsZhcxGzbnO4HeqaAntrvOnVE5RGrDRMMLjnmooblSINei/xD05Ma0wQ==}
+    engines: {node: '>= 20'}
+    hasBin: true
+
   math-intrinsics@1.1.0:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
     engines: {node: '>= 0.4'}
@@ -1852,6 +1863,9 @@ packages:
         optional: true
       babel-plugin-macros:
         optional: true
+
+  sugar-high@2.8.0:
+    resolution: {integrity: sha512-tiuB19ISlqfAO0JiggnCuWhOC+IrB6Mh6bSTXY+BXQ42hGU8ArqSp+vNkC+lH0VrhyoW4c6dSJShbE94LOHoSg==}
 
   supports-preserve-symlinks-flag@1.0.0:
     resolution: {integrity: sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==}
@@ -3568,6 +3582,8 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
+  marked@18.4.2: {}
+
   math-intrinsics@1.1.0: {}
 
   merge2@1.4.1: {}
@@ -3963,6 +3979,8 @@ snapshots:
       react: 19.3.1
     optionalDependencies:
       '@babel/core': 7.29.20
+
+  sugar-high@2.8.0: {}
 
   supports-preserve-symlinks-flag@1.0.0: {}
 

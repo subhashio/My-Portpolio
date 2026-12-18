@@ -1,7 +1,22 @@
 import type { MetadataRoute } from "next";
+import { getPosts } from "@/lib/blog";
 import { site } from "@/lib/content";
 
-// The whole site is one page. Add new pages here when there are more.
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: site.url, changeFrequency: "monthly", priority: 1 }];
+  const posts = getPosts();
+  return [
+    { url: site.url, changeFrequency: "monthly", priority: 1 },
+    {
+      url: `${site.url}/blog`,
+      lastModified: posts[0]?.date,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    ...posts.map((post) => ({
+      url: `${site.url}/blog/${post.slug}`,
+      lastModified: post.updated ?? post.date,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  ];
 }
