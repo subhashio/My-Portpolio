@@ -1,7 +1,7 @@
 ---
 title: "Spring Boot Modular Monolith: Why I Skipped Microservices"
 description: How I structured a Spring Boot 3 modular monolith with session auth, Redis caching, Flyway and audit logs, and the trade-offs I'd fix next.
-date: 2026-12-18
+date: 2026-12-04
 tags: Spring Boot, Java, Architecture, PostgreSQL, Redis
 ---
 

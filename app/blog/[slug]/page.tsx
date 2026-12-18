@@ -11,7 +11,8 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/blog/[slug]">): Promise<Metadata> {
   const post = getPost((await params).slug);
-  if (!post) return {};
+  // Checked here too: metadata runs before the page streams, so an unknown post gets a real 404 status.
+  if (!post) notFound();
   const url = `/blog/${post.slug}`;
   return {
     title: post.title,
