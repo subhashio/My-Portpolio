@@ -51,8 +51,9 @@ export const site = {
 export const seo = {
   title: "Subhash Adhikari | Backend Focused Full Stack Engineer",
   jobTitle: "Backend Focused Full Stack Engineer",
+  /** Keep under 160 characters: Bing flags longer ones and Google cuts them off. */
   description:
-    "Backend-focused full stack engineer from Nepal building scalable, production-ready web applications with clean APIs, secure authentication and reliable data, using NestJS, Spring Boot, PostgreSQL and Next.js.",
+    "Backend-focused full stack engineer in Nepal building scalable web apps with NestJS, Spring Boot, PostgreSQL and Next.js: clean APIs and secure auth.",
   /** Other names people search for you by. */
   alternateNames: ["Subhash Seenu"],
   keywords: [
