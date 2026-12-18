@@ -163,7 +163,7 @@ export const projects: Project[] = [
     title: "HRM System",
     summary:
       "Multi-tenant HR platform that keeps each company's data fully separate, covering employees, attendance, payroll and projects, with role-based access and a drag-and-drop Kanban board.",
-    stack: ["Next.js", "NestJS", "PostgreSQL", "Redis", "Docker"],
+    stack: ["Next.js", "NestJS", "PostgreSQL", "Prisma", "Redis", "Docker"],
     demoUrl: "https://hrm.subhashadhikari.dev/",
     repos: [{ label: "GitHub", url: "https://github.com/subhashio/hrm-fyp" }],
   },
@@ -174,7 +174,7 @@ export const projects: Project[] = [
     title: "Shopit",
     summary:
       "E-commerce platform with secure checkout, orders and inventory. I built the spin-the-wheel rewards, loyalty, referral, affiliate and support ticketing modules.",
-    stack: ["Next.js", "NestJS", "PostgreSQL", "Tailwind CSS"],
+    stack: ["Next.js", "NestJS", "PostgreSQL", "Redis", "BullMQ", "Docker", "Tailwind CSS"],
     demoUrl: "https://shopitnepal.com/",
   },
   {
@@ -203,7 +203,7 @@ export const projects: Project[] = [
     title: "Bull House",
     summary:
       "Platform for Nepal's share market with live NEPSE data, analysis and investing courses. I worked on the support ticket system and Telegram-style broadcast channels, which can be read-only or two-way.",
-    stack: ["Next.js"],
+    stack: ["Next.js", "NestJS", "Redis", "BullMQ", "Docker"],
     demoUrl: "https://bullhouseinvestment.com/",
   },
   {
